@@ -1,4 +1,4 @@
-首先辛苦asdjj写了这三个脚本给大家使用，他们分别是头发ChaCustomHairComponent，饰品ChaAccessoryComponent，和服装ChaClothesComponent的脚本。
+这三个脚本可以在本仓库中找到，他们分别是头发ChaCustomHairComponent，饰品ChaAccessoryComponent，和服装ChaClothesComponent的脚本。
 
 每个脚本的属性都不尽相同，此页面针对各个属性是什么含义的进行讲解。
 
@@ -112,7 +112,7 @@ Paint 0x 参数示意图
 
 # Description of the properties of the component scripts in Unity
 
-First of all, just want to thank asdjj for writing these three scripts for everyone to use. They are the scripts for hair ChaCustomHairComponent, accessories ChaAccessoryComponent, and clothing ChaClothesComponent.
+First of all, they are the scripts for hair ChaCustomHairComponent, accessories ChaAccessoryComponent, and clothing ChaClothesComponent. You can find them in this repository.
 
 The properties of each script are different. This page explains what each property means.
 
