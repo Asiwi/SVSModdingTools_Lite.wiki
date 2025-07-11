@@ -27,11 +27,13 @@
 
 ***
 
-到这一步实际上你就完成了mod的数据制作，但是我个人建议你在最终完成mod后清理一下mod文件中不用的冗余文件，具体可以参照[这里]。
+到这一步实际上你就完成了mod的数据制作，但是我个人建议你在最终完成mod后清理一下mod文件中不用的冗余文件，你可以将你容器中已经完全做好的Animator全部复制到一个空的Unity3d文件中，这样没有被引用的文件就都清理掉了。
+
+![12](https://github.com/user-attachments/assets/9915fee3-e5eb-4eb7-bf96-09449ff6761b)
 
 保存你的文件到游戏目录中abdata内的某个地方（通常为了保证文件目录的整洁，我建议你放在abdata/char/MOD/内）
 
-配置好调用mod所需的list文件，如果你不知道这个是什么，可以参考[这里]
+配置好调用mod所需的list文件。
 
 这样你的mod就完工了，可以将必要的文件进行打包并准备发布了。
 
@@ -68,10 +70,12 @@ Note! If you have multiple meshes in your animator, you must do this operation f
 
 ***
 
-Now you have actually completed built mod data at this point, but I personally recommend that you clean up the redundant files in the mod file after you have completed the mod. For details, please refer to [here].
+Now you have actually completed built mod data at this point, but I personally recommend that you clean up the redundant files in the mod file after you have completed the mod. You can copy all the Animators that have been completely completed in your container to an empty Unity3d file, so that all the unreferenced files will be cleaned up.
+
+![12](https://github.com/user-attachments/assets/9915fee3-e5eb-4eb7-bf96-09449ff6761b)
 
 Save your file to a location in abdata in the game directory (usually to ensure the cleanliness of the file directory, I recommend that you put it in abdata/char/MOD/)
 
-Configure the list file required to call the mod. If you don't know what this is, you can go to [here]
+Configure the list file required to call the mod. 
 
 Now your mod is complete and you can package the necessary files and prepare to publish them.
