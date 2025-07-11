@@ -10,7 +10,7 @@
 
 3.使用Blender进行FBX的导出以供SB3UG或Unity直接使用
 
-**如果你是自己进行建模或仅仅使用官方模型进行权重传递，不打算使用官方网格改模后放入游戏加载，直接看第三步Blender导出即可。**
+**如果你是自己进行建模或仅仅使用官方模型进行权重传递，不打算使用官方网格改模后放入游戏加载，直接看[第三步Blender导出](https://github.com/Asiwi/SVSModdingTools_Lite/wiki/SB3UG%E4%B8%8EBlender%E7%9A%84%E5%AF%BC%E5%85%A5%E4%B8%8E%E5%AF%BC%E5%87%BA#3-blender%E5%AF%BC%E5%87%BA%E9%83%A8%E5%88%86)即可。**
 
 ## 怎么操作
 
