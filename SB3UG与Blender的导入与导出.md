@@ -84,13 +84,13 @@ This page mainly introduces:
 
 ## How to do
 
-### Using SB3UG to export FBX
+### 1. Using SB3UG to export FBX
 
 Select the Mesh you want to export (select SkinnedMeshRenderer or MeshRenderer), then click Export. If you want to export multiple meshes under the same Animator, hold Ctrl and select multiple Mesh and then click Export.
 
 ![SB3UG导出](https://github.com/user-attachments/assets/6307738e-62af-4705-87b7-e7d859454447)
 
-### Using Blender to import FBX
+### 2. Using Blender to import FBX
 
 FBX import settings (mainly scale by 100, other settings should not be changed)
 
@@ -126,7 +126,7 @@ So we have to subtract the length of your binding bone (**usually is 0.01 but th
 
 In this way, we have handled the relationship between the mesh and the bones.
 
-### Using Blender to export FBX
+### 3. Using Blender to export FBX
 
 Although Unity can seamlessly support .blend files, but I still recommended you to use FBX files for data transfer, because FBX files exported according to this specification can also import to game mod file by using SB3UG. When you find model weight bugs or penetration and fixed them after packaging, using new FBX to directly replace the old mesh file through SB3UG is more efficient than let unity pack the abdata again.
 
