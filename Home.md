@@ -1,4 +1,4 @@
-这个wiki主要记录一下svs&hc的mod的新生产方式和一些技术细节。英文都在中文下面，机翻英语，就大概校对一下。
+这个wiki主要记录一下svs&hc的mod的新生产方式和一些技术细节。本文的英语均为机翻英语，个人智力和精力有限，很欢迎你帮忙纠正其中的错误。
 
 This wiki mainly introduces the new mod production workflow and some technical details of SVS&HC mods. 
 
