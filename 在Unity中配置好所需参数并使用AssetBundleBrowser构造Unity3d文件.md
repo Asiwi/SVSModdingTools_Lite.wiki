@@ -20,7 +20,7 @@
 
 ![image](https://github.com/user-attachments/assets/b9518d70-b3b6-4a36-ad77-021cb395bb0e)
 
-6. 在prefab里面的最顶层元素添加对应的脚本
+6. 在prefab里面的最顶层元素添加对应的[脚本](https://github.com/Asiwi/SVSModdingTools_Lite/tree/master/Scripts)
 
 ![image](https://github.com/user-attachments/assets/2d2ac033-dd68-49f4-b175-398f0b84e578)
 
@@ -66,7 +66,7 @@ After you export fbx using blender, you can start packaging it using unity.
 
 ![image](https://github.com/user-attachments/assets/b9518d70-b3b6-4a36-ad77-021cb395bb0e)
 
-6. Add the corresponding script to the top-level element in the prefab
+6. Add the corresponding [script](https://github.com/Asiwi/SVSModdingTools_Lite/tree/master/Scripts) to the top-level element in the prefab
 
 ![image](https://github.com/user-attachments/assets/2d2ac033-dd68-49f4-b175-398f0b84e578)
 
