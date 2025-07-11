@@ -80,7 +80,7 @@ This page mainly introduces:
 
 3. Use Blender to export FBX for direct use in SB3UG or Unity
 
-**If you are modeling by yourself or just using the official model for weight transfer, and do not plan to use the official mesh to remodel and then backfill it in the game, you just need read step 3 to know how to export.**
+**If you are modeling by yourself or just using the official model for weight transfer, and do not plan to use the official mesh to remodel and then backfill it in the game, you just need read [step 3](https://github.com/Asiwi/SVSModdingTools_Lite/wiki/SB3UG%E4%B8%8EBlender%E7%9A%84%E5%AF%BC%E5%85%A5%E4%B8%8E%E5%AF%BC%E5%87%BA#3-using-blender-to-export-fbx) to know how to export.**
 
 ## How to do
 
