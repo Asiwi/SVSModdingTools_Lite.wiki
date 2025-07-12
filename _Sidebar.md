@@ -34,14 +34,14 @@ HC&SVS Mod Blender-Unity workflow
 >
 >[Unity Environment Configuration](https://github.com/Asiwi/SVSModdingTools_Lite/wiki/Unity-Environment-Configuration)
 >
->[Config in Unity and using AssetBundleBrowser to build the mod file](https://github.com/Asiwi/SVSModdingTools_Lite/wiki/%E5%9C%A8Unity%E4%B8%AD%E9%85%8D%E7%BD%AE%E5%A5%BD%E6%89%80%E9%9C%80%E5%8F%82%E6%95%B0%E5%B9%B6%E4%BD%BF%E7%94%A8AssetBundleBrowser%E6%9E%84%E9%80%A0Unity3d%E6%96%87%E4%BB%B6#configure-the-required-parameters-in-unity-and-use-assetbundlebrowser-to-build-the-mod-file)
+>[Config in Unity and using AssetBundleBrowser to build the mod file](https://github.com/Asiwi/SVSModdingTools_Lite/wiki/configure-the-required-parameters-in-unity-and-use-assetbundlebrowser-to-build-the-mod-file)
 >
->[Replace the Material and other fix in SB3UG](https://github.com/Asiwi/SVSModdingTools_Lite/wiki/%E5%9C%A8SB3UG%E4%B8%AD%E6%9B%BF%E6%8D%A2Material%E4%B8%8E%E5%85%B6%E4%BB%96%E4%BF%AE%E6%AD%A3%E5%B9%B6%E5%AE%8C%E6%88%90mod%E7%9A%84%E6%9E%84%E5%BB%BA#replace-the-material-and-other-fix-in-sb3ug-and-complete-the-mod-build)
+>[Replace the Material and other fix in SB3UG](https://github.com/Asiwi/SVSModdingTools_Lite/wiki/replace-the-material-and-other-fix-in-sb3ug-and-complete-the-mod-build)
 
 Links to other related articles involved in the workflow
 
->[The specific functions of each texture in SVS and HC](https://github.com/Asiwi/SVSModdingTools_Lite/wiki/SVS%E4%B8%AD%E5%90%84%E4%B8%AA%E8%B4%B4%E5%9B%BE%E7%9A%84%E5%AE%9A%E4%B9%89#the-specific-functions-of-each-texture-in-svs-and-hc)
+>[The specific functions of each texture in SVS and HC](https://github.com/Asiwi/SVSModdingTools_Lite/wiki/the-specific-functions-of-each-texture-in-svs-and-hc)
 >
->[Description of the properties of the component scripts in Unity](https://github.com/Asiwi/SVSModdingTools_Lite/wiki/%E5%85%B3%E4%BA%8Eunity%E4%B8%AD%E7%9A%84%E4%B8%89%E4%B8%AA%E8%84%9A%E6%9C%AC%E5%90%84%E4%B8%AA%E5%B1%9E%E6%80%A7%E7%9A%84%E8%AF%B4%E6%98%8E#description-of-the-properties-of-the-component-scripts-in-unity)
+>[Description of the properties of the component scripts in Unity](https://github.com/Asiwi/SVSModdingTools_Lite/wiki/description-of-the-properties-of-the-component-scripts-in-unity)
 >
->[MagicaCloth physics system configuration in Unity](https://github.com/Asiwi/SVSModdingTools_Lite/wiki/MagicaCloth%E7%89%A9%E7%90%86%E5%9C%A8Unity%E4%B8%AD%E7%9A%84%E9%85%8D%E7%BD%AE#magicacloth-physics-system-configuration-in-unity)
+>[MagicaCloth physics system configuration in Unity](https://github.com/Asiwi/SVSModdingTools_Lite/wiki/magicacloth-physics-system-configuration-in-unity)
