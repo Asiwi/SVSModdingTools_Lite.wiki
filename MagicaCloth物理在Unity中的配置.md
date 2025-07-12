@@ -54,7 +54,7 @@ d.选择需要的Preset后，点击Create即可完成物理的创建
 
 ## 饰品 (AO part)
 
-饰品的物理配置方式与头发完全相同，并且HC和SVS已验证过完全支持饰品使用MBC物理，因为官方样例全部使用的是DynamicBone所以可能会给大家造成饰品不支持MBC的错觉。
+饰品的物理配置方式与头发完全相同，并且HC和SVS已验证过完全支持饰品使用MBC物理，官方之所以使用DynamicBone是因为官方没有写MagicaCloth的禁用代码，当你配置MagicaCloth的物理后，你配置的FKBone功能将失效！如果你需要FKBone的功能，请配置DynamicBone物理而不是MagicaCloth的物理。
 
 
 # MagicaCloth physics system configuration in Unity
@@ -115,4 +115,4 @@ There are also cf\_j\_handsk\_[LR]\_[] for the hands and cf\_s\_shoulder\_sk\_f\
 
 ## Accessory (AO part)
 
-The physical configuration of accessory is exactly same as that of hair, and HC and SVS have verified that they fully support using MBC physics for accessory. Because all official samples use DynamicBone, it may give people the impression that accessories do not support MBC.
+The physical configuration of accessories is exactly the same as that of hair, and we have verified that HC&SVS fully support MBC physics for accessories. The official reason why DynamicBone is used for all accessories part is because the official has not written a disable code for MagicaCloth. When you configure MagicaCloth's physics, the FKBone function will be invalid! If you need the function of FKBone, please configure DynamicBone physics instead of MagicaCloth's physics.
