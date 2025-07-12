@@ -1,0 +1,3 @@
+I assume that all readers of this wiki have certain modeling or model transplantation capabilities, and this article mainly introduces the Blender+Unity workflow for game MOD. The software used to make meshes and textures depends on your preference. Blender is only used to output FBX, and you can replace it with any modeling software you are familiar with.
+
+Secondly, you should have a general understanding that a complete HC&SVS Mod should include at least 2 files: a List file and a MOD file. You can refer to KK's tutorial on how to make a List file. This wiki introduces the process of making a MOD file.
