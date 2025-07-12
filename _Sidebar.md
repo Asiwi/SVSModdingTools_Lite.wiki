@@ -26,11 +26,11 @@ HC&SVS Mod Blender-Unity 工作流
 
 [Intro](https://github.com/Asiwi/SVSModdingTools_Lite/wiki)
 
-[Read First](https://github.com/Asiwi/SVSModdingTools_Lite/wiki/%E6%88%91%E5%BA%94%E8%AF%A5%E5%9C%A8%E5%81%9AMOD%E4%B9%8B%E5%89%8D%E5%87%86%E5%A4%87%E5%A5%BD%E4%BB%80%E4%B9%88#read-first)
+[Read First](https://github.com/Asiwi/SVSModdingTools_Lite/wiki/Read-First)
 
 HC&SVS Mod Blender-Unity workflow
 
->[SB3UG and Blender FBX import&export](https://github.com/Asiwi/SVSModdingTools_Lite/wiki/SB3UG%E4%B8%8EBlender%E7%9A%84%E5%AF%BC%E5%85%A5%E4%B8%8E%E5%AF%BC%E5%87%BA#sb3ug-and-blender-fbx-importexport)
+>[SB3UG and Blender FBX import&export](https://github.com/Asiwi/SVSModdingTools_Lite/wiki/SB3UG-and-Blender-FBX-import&export)
 >
 >[Unity Environment Configuration](https://github.com/Asiwi/SVSModdingTools_Lite/wiki/Unity%E7%8E%AF%E5%A2%83%E7%9A%84%E9%85%8D%E7%BD%AE#unity-environment-configuration)
 >
