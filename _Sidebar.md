@@ -32,7 +32,7 @@ HC&SVS Mod Blender-Unity workflow
 
 >[SB3UG and Blender FBX import&export](https://github.com/Asiwi/SVSModdingTools_Lite/wiki/SB3UG-and-Blender-FBX-import&export)
 >
->[Unity Environment Configuration](https://github.com/Asiwi/SVSModdingTools_Lite/wiki/Unity%E7%8E%AF%E5%A2%83%E7%9A%84%E9%85%8D%E7%BD%AE#unity-environment-configuration)
+>[Unity Environment Configuration](https://github.com/Asiwi/SVSModdingTools_Lite/wiki/Unity-Environment-Configuration)
 >
 >[Config in Unity and using AssetBundleBrowser to build the mod file](https://github.com/Asiwi/SVSModdingTools_Lite/wiki/%E5%9C%A8Unity%E4%B8%AD%E9%85%8D%E7%BD%AE%E5%A5%BD%E6%89%80%E9%9C%80%E5%8F%82%E6%95%B0%E5%B9%B6%E4%BD%BF%E7%94%A8AssetBundleBrowser%E6%9E%84%E9%80%A0Unity3d%E6%96%87%E4%BB%B6#configure-the-required-parameters-in-unity-and-use-assetbundlebrowser-to-build-the-mod-file)
 >
