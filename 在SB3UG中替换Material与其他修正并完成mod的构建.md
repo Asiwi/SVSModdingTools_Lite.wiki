@@ -7,11 +7,11 @@
 
 ## 2. 删除你文件中的shader，并从官方文件中复制对应的shader到你的文件里
 
-![2](https://github.com/user-attachments/assets/69b67bb8-0d75-4869-9770-c9b983967587)
+![2](https://github.com/user-attachments/assets/03583c7d-a257-4f15-bca1-b049616e73f5)
 
 当然你也可以直接删除shader和material然后复制官方的一个材质把原有的材质直接替换，复制材质时会自动将它调用的shader和贴图一同复制过来。
 
-![3](https://github.com/user-attachments/assets/03583c7d-a257-4f15-bca1-b049616e73f5)
+![3](https://github.com/user-attachments/assets/69b67bb8-0d75-4869-9770-c9b983967587)
 
 ## 3. 打开你制作mod的animator并将材质其中调用的shader修改正确。
 
