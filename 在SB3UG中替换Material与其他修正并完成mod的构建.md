@@ -13,13 +13,19 @@
 
 ![3](https://github.com/user-attachments/assets/69b67bb8-0d75-4869-9770-c9b983967587)
 
-## 3. 打开你制作mod的animator并将材质其中调用的shader修改正确。
+## 3. 保存你的文件到游戏目录中abdata内的某个地方（通常为了保证文件目录的整洁，我建议你放在abdata/char/MOD/内）
+
+<img alt="image" src="https://github.com/user-attachments/assets/b56e6ec7-9bdc-4052-96e9-7503bc736114" />
+
+**请务必执行此步骤让sb3导入贴图格式数据，否则你将无法导入贴图。**
+
+## 4. 打开你制作mod的animator并将材质其中调用的shader修改正确。
 
 ![4](https://github.com/user-attachments/assets/f75e1b9b-89a2-47cc-b3b1-7e596c3c4b98)
 
-## 4. 将你制作的贴图导入到你的mod中并在材质里进行调用（游戏中不同贴图的定义请参考[这里](https://github.com/Asiwi/SVSModdingTools_Lite/wiki/SVS%E4%B8%AD%E5%90%84%E4%B8%AA%E8%B4%B4%E5%9B%BE%E7%9A%84%E5%AE%9A%E4%B9%89)
+## 5. 将你制作的贴图导入到你的mod中并在材质里进行调用（游戏中不同贴图的定义请参考[这里](https://github.com/Asiwi/SVSModdingTools_Lite/wiki/SVS%E4%B8%AD%E5%90%84%E4%B8%AA%E8%B4%B4%E5%9B%BE%E7%9A%84%E5%AE%9A%E4%B9%89)
 
-## 5. 删除多余的骨骼（必要操作）
+## 6. 删除多余的骨骼（必要操作）
 
 ![5](https://github.com/user-attachments/assets/d23966c5-38e4-43ec-846a-f2642c5bfcf3)
 
@@ -31,7 +37,7 @@
 
 ![6](https://github.com/user-attachments/assets/2f551d47-425d-4e36-9b2f-b66f05df6d96)
 
-保存你的文件到游戏目录中abdata内的某个地方（通常为了保证文件目录的整洁，我建议你放在abdata/char/MOD/内）
+
 
 配置好调用mod所需的list文件。
 
